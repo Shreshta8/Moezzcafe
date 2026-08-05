@@ -1,0 +1,6 @@
+{
+  "name": "Moe'Z Café - Chai & Chill",
+  "description": "A luxury editorial landing page experience for Moe'Z Café, featuring signature chai, artisanal coffee, PS5 gaming lounge, board games, and private event catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
